@@ -1,0 +1,149 @@
+Month,Direction,Border Crossing,US State,Value USD,Weight Kg,Freight Charges USD
+2026-10-01,US to Ontario,Alexandria Bay NY,California,4658570,0,73301
+2026-10-01,US to Ontario,Alexandria Bay NY,Illinois,4375527,0,116500
+2026-10-01,US to Ontario,Alexandria Bay NY,Indiana,6854652,0,141531
+2026-10-01,US to Ontario,Alexandria Bay NY,Kentucky,11460385,0,152247
+2026-10-01,US to Ontario,Alexandria Bay NY,Michigan,1669834,0,33352
+2026-10-01,US to Ontario,Alexandria Bay NY,New York,102224485,0,1651930
+2026-10-01,US to Ontario,Alexandria Bay NY,Ohio,42328557,0,842495
+2026-10-01,US to Ontario,Alexandria Bay NY,Other states,235604852,0,4381341
+2026-10-01,US to Ontario,Alexandria Bay NY,Pennsylvania,94134184,0,1832745
+2026-10-01,US to Ontario,Alexandria Bay NY,Texas,6618728,0,139333
+2026-10-01,US to Ontario,Champlain-Rouses Point NY,California,1206708,0,58026
+2026-10-01,US to Ontario,Champlain-Rouses Point NY,Illinois,3088407,0,126900
+2026-10-01,US to Ontario,Champlain-Rouses Point NY,Indiana,1672142,0,73352
+2026-10-01,US to Ontario,Champlain-Rouses Point NY,Kentucky,1098916,0,41456
+2026-10-01,US to Ontario,Champlain-Rouses Point NY,Michigan,1036126,0,36415
+2026-10-01,US to Ontario,Champlain-Rouses Point NY,New York,1862878,0,86620
+2026-10-01,US to Ontario,Champlain-Rouses Point NY,Ohio,3419400,0,43697
+2026-10-01,US to Ontario,Champlain-Rouses Point NY,Other states,21514230,0,731192
+2026-10-01,US to Ontario,Champlain-Rouses Point NY,Pennsylvania,2920397,0,68187
+2026-10-01,US to Ontario,Champlain-Rouses Point NY,Texas,1153921,0,40799
+2026-10-01,US to Ontario,Buffalo-Niagara Falls NY,California,55364374,0,999733
+2026-10-01,US to Ontario,Buffalo-Niagara Falls NY,Illinois,89859999,0,914600
+2026-10-01,US to Ontario,Buffalo-Niagara Falls NY,Indiana,13606512,0,280954
+2026-10-01,US to Ontario,Buffalo-Niagara Falls NY,Kentucky,21786845,0,590991
+2026-10-01,US to Ontario,Buffalo-Niagara Falls NY,Michigan,21929820,0,900108
+2026-10-01,US to Ontario,Buffalo-Niagara Falls NY,New York,379837697,0,6270026
+2026-10-01,US to Ontario,Buffalo-Niagara Falls NY,Ohio,292213335,0,6753752
+2026-10-01,US to Ontario,Buffalo-Niagara Falls NY,Other states,1618420233,0,27670614
+2026-10-01,US to Ontario,Buffalo-Niagara Falls NY,Pennsylvania,481033251,0,9530528
+2026-10-01,US to Ontario,Buffalo-Niagara Falls NY,Texas,65829100,0,1330924
+2026-10-01,US to Ontario,Pembina ND,California,2097477,0,42172
+2026-10-01,US to Ontario,Pembina ND,Illinois,7822446,0,251276
+2026-10-01,US to Ontario,Pembina ND,Indiana,6548677,0,382119
+2026-10-01,US to Ontario,Pembina ND,Kentucky,1579460,0,71582
+2026-10-01,US to Ontario,Pembina ND,Michigan,2706954,0,157770
+2026-10-01,US to Ontario,Pembina ND,New York,2358200,0,138782
+2026-10-01,US to Ontario,Pembina ND,Ohio,8550599,0,366578
+2026-10-01,US to Ontario,Pembina ND,Other states,22302621,0,908139
+2026-10-01,US to Ontario,Pembina ND,Pennsylvania,6428477,0,218867
+2026-10-01,US to Ontario,Pembina ND,Texas,4719271,0,118736
+2026-10-01,US to Ontario,Detroit MI,California,287185360,0,5499002
+2026-10-01,US to Ontario,Detroit MI,Illinois,457957488,0,8991264
+2026-10-01,US to Ontario,Detroit MI,Indiana,522891463,0,9518462
+2026-10-01,US to Ontario,Detroit MI,Kentucky,367744264,0,7103087
+2026-10-01,US to Ontario,Detroit MI,Michigan,750575434,0,13954452
+2026-10-01,US to Ontario,Detroit MI,New York,37918978,0,590028
+2026-10-01,US to Ontario,Detroit MI,Ohio,789195618,0,12665823
+2026-10-01,US to Ontario,Detroit MI,Other states,1966491822,0,40985896
+2026-10-01,US to Ontario,Detroit MI,Pennsylvania,275499348,0,4020163
+2026-10-01,US to Ontario,Detroit MI,Texas,751136013,0,9750522
+2026-10-01,US to Ontario,Port Huron MI,California,309945189,0,6163595
+2026-10-01,US to Ontario,Port Huron MI,Illinois,339844499,0,6179736
+2026-10-01,US to Ontario,Port Huron MI,Indiana,173400575,0,3098913
+2026-10-01,US to Ontario,Port Huron MI,Kentucky,62672604,0,979769
+2026-10-01,US to Ontario,Port Huron MI,Michigan,248515591,0,5386812
+2026-10-01,US to Ontario,Port Huron MI,New York,25317513,0,558014
+2026-10-01,US to Ontario,Port Huron MI,Ohio,89892190,0,1904244
+2026-10-01,US to Ontario,Port Huron MI,Other states,883847907,0,16041032
+2026-10-01,US to Ontario,Port Huron MI,Pennsylvania,16368833,0,387885
+2026-10-01,US to Ontario,Port Huron MI,Texas,188771466,0,3459396
+2026-10-01,US to Ontario,Low-value shipments (no port),California,629911,0,21358
+2026-10-01,US to Ontario,Low-value shipments (no port),Illinois,7092,0,241
+2026-10-01,US to Ontario,Low-value shipments (no port),Kentucky,5883,0,199
+2026-10-01,US to Ontario,Low-value shipments (no port),New York,151589968,0,5150089
+2026-10-01,US to Ontario,Low-value shipments (no port),Ohio,17136,0,498
+2026-10-01,US to Ontario,Low-value shipments (no port),Other states,871406,0,29578
+2026-10-01,US to Ontario,Low-value shipments (no port),Pennsylvania,95483,0,3243
+2026-10-01,US to Ontario,Low-value shipments (no port),Texas,453190,0,15409
+2026-10-01,US to Ontario,Other ports,California,3989217,0,80770
+2026-10-01,US to Ontario,Other ports,Illinois,17966512,0,360775
+2026-10-01,US to Ontario,Other ports,Indiana,4914891,0,128733
+2026-10-01,US to Ontario,Other ports,Kentucky,1865899,0,45874
+2026-10-01,US to Ontario,Other ports,Michigan,14575150,0,355836
+2026-10-01,US to Ontario,Other ports,New York,30315341,0,476228
+2026-10-01,US to Ontario,Other ports,Ohio,5961192,0,180263
+2026-10-01,US to Ontario,Other ports,Other states,109311514,0,2035326
+2026-10-01,US to Ontario,Other ports,Pennsylvania,9307726,0,206193
+2026-10-01,US to Ontario,Other ports,Texas,8677285,0,181837
+2026-10-01,Ontario to US,Alexandria Bay NY,California,1311691,33226,92564
+2026-10-01,Ontario to US,Alexandria Bay NY,Illinois,3385130,3201058,40487
+2026-10-01,Ontario to US,Alexandria Bay NY,Indiana,1106065,205756,84992
+2026-10-01,Ontario to US,Alexandria Bay NY,Kentucky,1035991,198961,6688
+2026-10-01,Ontario to US,Alexandria Bay NY,Michigan,855613,111129,6836
+2026-10-01,Ontario to US,Alexandria Bay NY,New York,53037384,14716908,443908
+2026-10-01,Ontario to US,Alexandria Bay NY,Ohio,10646701,2710492,53683
+2026-10-01,Ontario to US,Alexandria Bay NY,Other states,94842853,17778825,1007534
+2026-10-01,Ontario to US,Alexandria Bay NY,Pennsylvania,40185259,12516836,340608
+2026-10-01,Ontario to US,Alexandria Bay NY,Texas,1900478,1375875,75938
+2026-10-01,Ontario to US,Champlain-Rouses Point NY,California,1299838,64309,15439
+2026-10-01,Ontario to US,Champlain-Rouses Point NY,Illinois,281231,19727,7995
+2026-10-01,Ontario to US,Champlain-Rouses Point NY,Indiana,368040,104506,7743
+2026-10-01,Ontario to US,Champlain-Rouses Point NY,Kentucky,75346,3108,1204
+2026-10-01,Ontario to US,Champlain-Rouses Point NY,Michigan,591970,48357,12661
+2026-10-01,Ontario to US,Champlain-Rouses Point NY,New York,31354593,4933844,291146
+2026-10-01,Ontario to US,Champlain-Rouses Point NY,Ohio,494019,593567,94071
+2026-10-01,Ontario to US,Champlain-Rouses Point NY,Other states,61023463,9148932,567806
+2026-10-01,Ontario to US,Champlain-Rouses Point NY,Pennsylvania,7614175,2096021,91745
+2026-10-01,Ontario to US,Champlain-Rouses Point NY,Texas,995874,296754,25588
+2026-10-01,Ontario to US,Buffalo-Niagara Falls NY,California,17061657,2980952,325287
+2026-10-01,Ontario to US,Buffalo-Niagara Falls NY,Illinois,28203632,22637885,471985
+2026-10-01,Ontario to US,Buffalo-Niagara Falls NY,Indiana,14140326,2287350,101935
+2026-10-01,Ontario to US,Buffalo-Niagara Falls NY,Kentucky,11634833,1617918,120720
+2026-10-01,Ontario to US,Buffalo-Niagara Falls NY,Michigan,32181696,5604038,426673
+2026-10-01,Ontario to US,Buffalo-Niagara Falls NY,New York,564118992,204414358,8358639
+2026-10-01,Ontario to US,Buffalo-Niagara Falls NY,Ohio,206027516,48986443,2308972
+2026-10-01,Ontario to US,Buffalo-Niagara Falls NY,Other states,1247964496,225271448,12644397
+2026-10-01,Ontario to US,Buffalo-Niagara Falls NY,Pennsylvania,433076941,118764558,3579038
+2026-10-01,Ontario to US,Buffalo-Niagara Falls NY,Texas,194370127,18985844,1756917
+2026-10-01,Ontario to US,Pembina ND,California,1751967,404494,5741
+2026-10-01,Ontario to US,Pembina ND,Illinois,6356451,972765,55201
+2026-10-01,Ontario to US,Pembina ND,Indiana,1831165,516131,48200
+2026-10-01,Ontario to US,Pembina ND,Kentucky,2367085,630002,38442
+2026-10-01,Ontario to US,Pembina ND,Michigan,3561289,616508,16666
+2026-10-01,Ontario to US,Pembina ND,New York,795467,194138,11204
+2026-10-01,Ontario to US,Pembina ND,Ohio,3208500,656443,21566
+2026-10-01,Ontario to US,Pembina ND,Other states,74168560,8795050,518283
+2026-10-01,Ontario to US,Pembina ND,Pennsylvania,5819592,381118,34435
+2026-10-01,Ontario to US,Pembina ND,Texas,5582354,585741,36059
+2026-10-01,Ontario to US,Detroit MI,California,157951707,24367311,1136877
+2026-10-01,Ontario to US,Detroit MI,Illinois,282828056,80754866,2536890
+2026-10-01,Ontario to US,Detroit MI,Indiana,293572769,72681595,3947245
+2026-10-01,Ontario to US,Detroit MI,Kentucky,214446073,46333412,3110796
+2026-10-01,Ontario to US,Detroit MI,Michigan,1232285430,343935161,27884641
+2026-10-01,Ontario to US,Detroit MI,New York,15657364,4086130,501326
+2026-10-01,Ontario to US,Detroit MI,Ohio,423201761,121162296,4275651
+2026-10-01,Ontario to US,Detroit MI,Other states,975563426,240798598,10956679
+2026-10-01,Ontario to US,Detroit MI,Pennsylvania,27613306,12253288,388371
+2026-10-01,Ontario to US,Detroit MI,Texas,419973651,75071122,7468462
+2026-10-01,Ontario to US,Port Huron MI,California,115209746,19864166,1685276
+2026-10-01,Ontario to US,Port Huron MI,Illinois,163244421,41887148,1864442
+2026-10-01,Ontario to US,Port Huron MI,Indiana,78195124,26372556,1024498
+2026-10-01,Ontario to US,Port Huron MI,Kentucky,31826732,9742689,383180
+2026-10-01,Ontario to US,Port Huron MI,Michigan,646429683,233770277,9277085
+2026-10-01,Ontario to US,Port Huron MI,New York,7759016,2097367,385838
+2026-10-01,Ontario to US,Port Huron MI,Ohio,73011209,26149661,1019175
+2026-10-01,Ontario to US,Port Huron MI,Other states,579063555,112953204,7830351
+2026-10-01,Ontario to US,Port Huron MI,Pennsylvania,11446448,1554095,125896
+2026-10-01,Ontario to US,Port Huron MI,Texas,141915072,28128998,1478394
+2026-10-01,Ontario to US,Other ports,California,27143790,3193355,223503
+2026-10-01,Ontario to US,Other ports,Illinois,24930731,2288220,170649
+2026-10-01,Ontario to US,Other ports,Indiana,11249377,3835139,253368
+2026-10-01,Ontario to US,Other ports,Kentucky,3080282,921921,54323
+2026-10-01,Ontario to US,Other ports,Michigan,18301450,15179591,596194
+2026-10-01,Ontario to US,Other ports,New York,32428222,18916074,443604
+2026-10-01,Ontario to US,Other ports,Ohio,6605030,1944486,121978
+2026-10-01,Ontario to US,Other ports,Other states,433189986,105221532,4825459
+2026-10-01,Ontario to US,Other ports,Pennsylvania,11477939,3070505,92042
+2026-10-01,Ontario to US,Other ports,Texas,86630174,5660434,498995

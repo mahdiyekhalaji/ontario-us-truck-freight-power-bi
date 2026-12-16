@@ -1,0 +1,31 @@
+Month,Direction,Commodity,HS Chapter,Value USD,Weight Kg,Freight Charges USD
+2026-10-01,US to Ontario,Cereal and bakery products,19,182590818,0,4609104
+2026-10-01,US to Ontario,Pharmaceuticals,30,468767456,0,4023566
+2026-10-01,US to Ontario,Plastics,39,651940887,0,17241715
+2026-10-01,US to Ontario,Paper and paperboard,48,255402195,0,7662032
+2026-10-01,US to Ontario,Precious metals and stones,71,261847802,0,4873032
+2026-10-01,US to Ontario,Iron and steel,72,257527991,0,7574192
+2026-10-01,US to Ontario,Articles of iron or steel,73,208952490,0,4779570
+2026-10-01,US to Ontario,Aluminum,76,213501755,0,3547530
+2026-10-01,US to Ontario,Machinery and computers,84,2408899254,0,31816365
+2026-10-01,US to Ontario,Electrical machinery,85,1367429794,0,19844514
+2026-10-01,US to Ontario,Vehicles and parts,87,1829961114,0,34017825
+2026-10-01,US to Ontario,Measuring and medical instruments,90,448109076,0,4358553
+2026-10-01,US to Ontario,Furniture,94,123921812,0,2508123
+2026-10-01,US to Ontario,Special classification,98,171076429,0,5449635
+2026-10-01,US to Ontario,All other commodities,OT,3709696325,0,82774459
+2026-10-01,Ontario to US,Cereal and bakery products,19,533698775,133178429,6307864
+2026-10-01,Ontario to US,Pharmaceuticals,30,156083189,2544018,324140
+2026-10-01,Ontario to US,Plastics,39,461812668,199916574,9232872
+2026-10-01,Ontario to US,Paper and paperboard,48,158853367,84832814,2059178
+2026-10-01,Ontario to US,Precious metals and stones,71,400151596,243078,77644
+2026-10-01,Ontario to US,Iron and steel,72,146883831,150409248,2106738
+2026-10-01,Ontario to US,Articles of iron or steel,73,141857761,56952829,2538779
+2026-10-01,Ontario to US,Aluminum,76,207221756,46355308,2068837
+2026-10-01,Ontario to US,Machinery and computers,84,1414983478,99200290,12695820
+2026-10-01,Ontario to US,Electrical machinery,85,644144990,34113276,16269380
+2026-10-01,Ontario to US,Vehicles and parts,87,1618479019,267153164,26487676
+2026-10-01,Ontario to US,Measuring and medical instruments,90,162566345,2690558,1046676
+2026-10-01,Ontario to US,Furniture,94,219142765,31352722,4189271
+2026-10-01,Ontario to US,Special classification,98,1072564660,161145863,11326449
+2026-10-01,Ontario to US,All other commodities,OT,2374415690,1149568401,31978860
